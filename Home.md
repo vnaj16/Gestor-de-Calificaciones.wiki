@@ -24,3 +24,6 @@ Se comenzó a desarrollar desde Julio del 2019 (inicio 4to ciclo) luego de haber
 
 ![](https://github.com/vnaj16/Gestor-de-Calificaciones/blob/master/Imagenes%20Wiki/CP1_Wiki_GC.png)
 ![](https://github.com/vnaj16/Gestor-de-Calificaciones/blob/master/Imagenes%20Wiki/CP2_Wiki_GC.png)
+
+# Estructura del Sistema
+![](https://github.com/vnaj16/Gestor-de-Calificaciones/blob/master/Imagenes%20Wiki/Estructura_GC.png)
